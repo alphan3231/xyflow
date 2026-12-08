@@ -1,5 +1,50 @@
 # @xyflow/vue
 
+## 2.1.0
+### Minor Changes
+
+
+
+- [#6183](https://github.com/xyflow/xyflow/pull/6183) [`4a5acc6`](https://github.com/xyflow/xyflow/commit/4a5acc6e16a118dac5387d83d6b3d649963c4977) - Add `getNodesBounds` to `useVueFlow` to calculate the bounds of nodes.
+
+
+### Patch Changes
+
+
+
+- [#6200](https://github.com/xyflow/xyflow/pull/6200) [`27d0693`](https://github.com/xyflow/xyflow/commit/27d06935f874a803adcac4c11b61e338ce591a75) - Use `node.a11yDescription.default` when keyboard support is on and `node.a11yDescription.keyboardDisabled` only when `disableKeyboardA11y` is set.
+  If you set your node description on `node.a11yDescription.keyboardDisabled` to work around this, move it to `node.a11yDescription.default`.
+
+
+- [#6165](https://github.com/xyflow/xyflow/pull/6165) [`2ca829e`](https://github.com/xyflow/xyflow/commit/2ca829e5ec164397967595f9ede98eac91293d80) - Apply negative `offset` values in `<Background />`
+
+
+
+- [#6175](https://github.com/xyflow/xyflow/pull/6175) [`e61df01`](https://github.com/xyflow/xyflow/commit/e61df016052ce2ab34b53689eafc20fe8c5fba10) - Stop auto-panning when dragged nodes reach their `extent` or `nodeExtent`.
+
+
+
+- [#6161](https://github.com/xyflow/xyflow/pull/6161) [`a72f2ab`](https://github.com/xyflow/xyflow/commit/a72f2abbb6bd72ca5605010585d50281b9ba1aca) - Support string values like `'240px'` for `width` and `height` in the `style` of `<MiniMap />`
+
+
+
+- [#6133](https://github.com/xyflow/xyflow/pull/6133) [`ec13391`](https://github.com/xyflow/xyflow/commit/ec133914f5a0d07c36a0344b2af2a2c12aece165) - Stop the viewport from auto-panning after the dragged node or selection is deleted.
+
+
+
+- [#5750](https://github.com/xyflow/xyflow/pull/5750) [`e1d3718`](https://github.com/xyflow/xyflow/commit/e1d371866987de141659072c10d04ee814d62fc1) - Keep a handle with `isConnectableEnd={false}` clickable while it's the start of a click connection. Align behaviour for `isConnectableStart` and `isConnectableEnd` across libraries.
+
+
+
+- [#6178](https://github.com/xyflow/xyflow/pull/6178) [`84f7f40`](https://github.com/xyflow/xyflow/commit/84f7f40c4ad6ceacad80553a21e422118a545c24) - Cancel pending click connections when clicking the pane and emit `clickConnectEnd`. Dropping a dragged connection on the pane no longer emits `paneClick`.
+
+
+
+- [#6194](https://github.com/xyflow/xyflow/pull/6194) [`bf2d498`](https://github.com/xyflow/xyflow/commit/bf2d498bfaed01dfde78462a5726b1f5777a7142) - Only update `useEdgesData` when the `id`, `type` or `data` of an observed edge changes, and return an edge's `data` as is instead of turning a missing `data` into `null`
+
+- Updated dependencies [[`27d0693`](https://github.com/xyflow/xyflow/commit/27d06935f874a803adcac4c11b61e338ce591a75), [`e61df01`](https://github.com/xyflow/xyflow/commit/e61df016052ce2ab34b53689eafc20fe8c5fba10), [`a72f2ab`](https://github.com/xyflow/xyflow/commit/a72f2abbb6bd72ca5605010585d50281b9ba1aca), [`8633276`](https://github.com/xyflow/xyflow/commit/8633276e4bf59df0878f818e4ea852bfd39549d5), [`ec13391`](https://github.com/xyflow/xyflow/commit/ec133914f5a0d07c36a0344b2af2a2c12aece165), [`e1d3718`](https://github.com/xyflow/xyflow/commit/e1d371866987de141659072c10d04ee814d62fc1), [`bf2d498`](https://github.com/xyflow/xyflow/commit/bf2d498bfaed01dfde78462a5726b1f5777a7142)]:
+  - @xyflow/system@1.0.2
+
 ## 2.0.3
 ### Patch Changes
 

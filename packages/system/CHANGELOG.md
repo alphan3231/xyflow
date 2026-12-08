@@ -1,5 +1,36 @@
 # @xyflow/system
 
+## 1.0.2
+### Patch Changes
+
+
+
+- [#6200](https://github.com/xyflow/xyflow/pull/6200) [`27d0693`](https://github.com/xyflow/xyflow/commit/27d06935f874a803adcac4c11b61e338ce591a75) - Use `node.a11yDescription.default` when keyboard support is on and `node.a11yDescription.keyboardDisabled` only when `disableKeyboardA11y` is set.
+  If you set your node description on `node.a11yDescription.keyboardDisabled` to work around this, move it to `node.a11yDescription.default`.
+
+
+- [#6175](https://github.com/xyflow/xyflow/pull/6175) [`e61df01`](https://github.com/xyflow/xyflow/commit/e61df016052ce2ab34b53689eafc20fe8c5fba10) - Stop auto-panning when dragged nodes reach their `extent` or `nodeExtent`.
+
+
+
+- [#6161](https://github.com/xyflow/xyflow/pull/6161) [`a72f2ab`](https://github.com/xyflow/xyflow/commit/a72f2abbb6bd72ca5605010585d50281b9ba1aca) - Support string values like `'240px'` for `width` and `height` in the `style` of `<MiniMap />`
+
+
+
+- [#6186](https://github.com/xyflow/xyflow/pull/6186) [`8633276`](https://github.com/xyflow/xyflow/commit/8633276e4bf59df0878f818e4ea852bfd39549d5) - Restore node selection and click callbacks when a flow is rendered inside a shadow root.
+
+
+
+- [#6133](https://github.com/xyflow/xyflow/pull/6133) [`ec13391`](https://github.com/xyflow/xyflow/commit/ec133914f5a0d07c36a0344b2af2a2c12aece165) - Stop the viewport from auto-panning after the dragged node or selection is deleted.
+
+
+
+- [#5750](https://github.com/xyflow/xyflow/pull/5750) [`e1d3718`](https://github.com/xyflow/xyflow/commit/e1d371866987de141659072c10d04ee814d62fc1) - Keep a handle with `isConnectableEnd={false}` clickable while it's the start of a click connection. Align behaviour for `isConnectableStart` and `isConnectableEnd` across libraries.
+
+
+
+- [#6194](https://github.com/xyflow/xyflow/pull/6194) [`bf2d498`](https://github.com/xyflow/xyflow/commit/bf2d498bfaed01dfde78462a5726b1f5777a7142) - Add `useEdgesData` hook to subscribe to the `data` of one or more edges
+
 ## 1.0.1
 ### Patch Changes
 

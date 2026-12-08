@@ -1,5 +1,54 @@
 # @xyflow/react
 
+## 13.1.0
+### Minor Changes
+
+
+
+- [#6161](https://github.com/xyflow/xyflow/pull/6161) [`02f4363`](https://github.com/xyflow/xyflow/commit/02f4363784b07df229ce303a3c14a4702af4b254) - Add `width` and `height` props to `<MiniMap />` to set its size in pixels
+
+
+
+- [#6194](https://github.com/xyflow/xyflow/pull/6194) [`bf2d498`](https://github.com/xyflow/xyflow/commit/bf2d498bfaed01dfde78462a5726b1f5777a7142) - Add `useEdgesData` hook to subscribe to the `data` of one or more edges
+
+
+### Patch Changes
+
+
+
+- [#6200](https://github.com/xyflow/xyflow/pull/6200) [`27d0693`](https://github.com/xyflow/xyflow/commit/27d06935f874a803adcac4c11b61e338ce591a75) - Use `node.a11yDescription.default` when keyboard support is on and `node.a11yDescription.keyboardDisabled` only when `disableKeyboardA11y` is set.
+  If you set your node description on `node.a11yDescription.keyboardDisabled` to work around this, move it to `node.a11yDescription.default`.
+
+
+- [#6165](https://github.com/xyflow/xyflow/pull/6165) [`2ca829e`](https://github.com/xyflow/xyflow/commit/2ca829e5ec164397967595f9ede98eac91293d80) - Apply negative `offset` values in `<Background />`
+
+
+
+- [#6175](https://github.com/xyflow/xyflow/pull/6175) [`e61df01`](https://github.com/xyflow/xyflow/commit/e61df016052ce2ab34b53689eafc20fe8c5fba10) - Stop auto-panning when dragged nodes reach their `extent` or `nodeExtent`.
+
+
+
+- [#6161](https://github.com/xyflow/xyflow/pull/6161) [`a72f2ab`](https://github.com/xyflow/xyflow/commit/a72f2abbb6bd72ca5605010585d50281b9ba1aca) - Support string values like `'240px'` for `width` and `height` in the `style` of `<MiniMap />`
+
+
+
+- [#6133](https://github.com/xyflow/xyflow/pull/6133) [`ec13391`](https://github.com/xyflow/xyflow/commit/ec133914f5a0d07c36a0344b2af2a2c12aece165) - Stop the viewport from auto-panning after the dragged node or selection is deleted.
+
+
+
+- [#5750](https://github.com/xyflow/xyflow/pull/5750) [`e1d3718`](https://github.com/xyflow/xyflow/commit/e1d371866987de141659072c10d04ee814d62fc1) - Keep a handle with `isConnectableEnd={false}` clickable while it's the start of a click connection. Align behaviour for `isConnectableStart` and `isConnectableEnd` across libraries.
+
+
+
+- [#6169](https://github.com/xyflow/xyflow/pull/6169) [`6f85128`](https://github.com/xyflow/xyflow/commit/6f85128ccb3977f01fceb9b174fd0ed53a28a9c3) - Return `null` from `useNodesData` when no node id is passed, as in v12.
+
+
+
+- [#6159](https://github.com/xyflow/xyflow/pull/6159) [`4c4eb80`](https://github.com/xyflow/xyflow/commit/4c4eb80ee6ee93f649f51c904febfebad4aae7a6) - Stop calling `useOnViewportChange` handlers after the component using the hook unmounts.
+
+- Updated dependencies [[`27d0693`](https://github.com/xyflow/xyflow/commit/27d06935f874a803adcac4c11b61e338ce591a75), [`e61df01`](https://github.com/xyflow/xyflow/commit/e61df016052ce2ab34b53689eafc20fe8c5fba10), [`a72f2ab`](https://github.com/xyflow/xyflow/commit/a72f2abbb6bd72ca5605010585d50281b9ba1aca), [`8633276`](https://github.com/xyflow/xyflow/commit/8633276e4bf59df0878f818e4ea852bfd39549d5), [`ec13391`](https://github.com/xyflow/xyflow/commit/ec133914f5a0d07c36a0344b2af2a2c12aece165), [`e1d3718`](https://github.com/xyflow/xyflow/commit/e1d371866987de141659072c10d04ee814d62fc1), [`bf2d498`](https://github.com/xyflow/xyflow/commit/bf2d498bfaed01dfde78462a5726b1f5777a7142)]:
+  - @xyflow/system@1.0.2
+
 ## 13.0.3
 ### Patch Changes
 
